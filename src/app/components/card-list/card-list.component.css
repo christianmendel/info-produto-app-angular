@@ -1,0 +1,61 @@
+.card_div {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #27292e;
+  padding: 10px;
+  height: auto;
+  margin: 10px;
+  width: 40%;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.bonus {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: red;
+  padding: 5px;
+  border-radius: 3px;
+}
+
+.card_div:hover {
+  border: 1px solid white;
+  cursor: pointer;
+}
+
+.card_div > div > h1 {
+  margin: 0;
+}
+
+.card_div > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card_div > img {
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card_div_order {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+
+@media screen and (min-width: 200px) and (max-width: 640px) {
+  .card_div {
+    width: 100%;
+    border-radius: 10px;
+    flex-wrap: wrap;
+  }
+
+  .card_div > div {
+    flex-direction: column;
+  }
+}

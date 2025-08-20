@@ -1,0 +1,28 @@
+<div class="line_point_scroll" *ngFor="let item of listScrollItems">
+  <div>
+    <div class="div_left">
+      <div class="div_left_content">
+        <img [src]="item.image" alt="" />
+      </div>
+    </div>
+
+    <div class="line">
+      <div class="line_content">
+        <div class="point" [ngStyle]="{ background: backgroundPoint }"></div>
+      </div>
+    </div>
+    
+    <div class="div_right">
+      <div>
+        <mat-icon
+          aria-hidden="false"
+          class="div_right_icon"
+        >{{item.icon}}</mat-icon>
+        <h1 class="big_title">{{ item.title }}</h1>
+      </div>
+      <div>
+        <p>{{ item.description }}</p>
+      </div>
+    </div>
+  </div>
+</div>

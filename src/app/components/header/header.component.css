@@ -1,0 +1,33 @@
+header > div {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header > div > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.logo {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+}
+
+.h1_logo {
+  color: #dfaf67;
+  font-size: 40px;
+  font-weight: 800;
+  text-align: center;
+}
+
+@media screen and (min-width: 200px) and (max-width: 640px) {
+  .h1_logo {
+    font-size: 30px;
+  }
+}

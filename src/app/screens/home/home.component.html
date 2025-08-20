@@ -1,0 +1,73 @@
+<app-header></app-header>
+
+<section class="fade_in">
+  <app-list-line-point-scroll
+    [backgroundPoint]="deffaultColorPoint"
+    [listScrollItems]="listScrollItems"
+  >
+  </app-list-line-point-scroll>
+
+  <app-button-action [title]="'COMPRA AGORA'"></app-button-action>
+</section>
+
+
+<hr />
+
+<section>
+  <h1 class="title">O que você vai aprender?</h1>
+  
+  <app-card-list [learnItems]="listLearnItems"></app-card-list>
+  
+  <app-button-action [title]="'QUERO APRENDER AGORA'"></app-button-action>
+</section>
+
+
+<hr />
+
+<section>
+  <h1 class="title">Resultados de quem já fatura com o Millions</h1>
+
+  <app-image-carrossel [resultsPeople]="resultsPeople"></app-image-carrossel>
+  
+  <app-button-action [title]="'QUERO LUCRAR COMO ESSAS PESSOAS'"></app-button-action>
+</section>
+
+
+<hr />
+
+<section>
+  <h1 class="title">
+    A revolução está só começando. Quem chega na frente bebe água limpa!
+  </h1>
+
+  <div class="div_notices">
+    <img src="../../../assets/notices/1.PNG" alt="" />
+    <img src="../../../assets/notices/2.PNG" alt="" />
+    <img src="../../../assets/notices/3.PNG" alt="" />
+  </div>
+  
+  <app-button-action [title]="'GARANTIR MINHA VAGA'"></app-button-action>
+</section>
+
+
+<hr />
+
+<section>
+  <h1 class="title">Perguntas Frequentes:</h1>
+
+  <mat-expansion-panel *ngFor="let item of commonQuestions">
+    <mat-expansion-panel-header>
+      <mat-panel-title>
+        <strong class="c_black">
+        {{ item.question }}
+        </strong>
+      </mat-panel-title>
+    </mat-expansion-panel-header>
+    <p class="c_black">{{ item.reply }}</p>
+  </mat-expansion-panel>
+
+  <app-button-action [title]="'QUERO MEU ACESSO'"></app-button-action>
+</section>
+
+
+<app-footer></app-footer>

@@ -1,0 +1,18 @@
+<div class="captura_container fade_in">
+    <h2 class="title">Captura</h2>
+    <p class="subtitle">Se você tiver alguma dúvida, sinta-se à vontade para me enviar uma mensagem!</p>
+    <form class="captura_form" [formGroup]="capturaForm" (ngSubmit)="submitForm()">
+      <div class="form_field">
+        <input type="text" placeholder="Seu nome" formControlName="name">
+      </div>
+      <div class="form_field">
+        <input type="email" placeholder="Seu email" formControlName="email">
+      </div>
+      <div class="form_field">
+        <textarea rows="4" placeholder="Sua mensagem" formControlName="message"></textarea>
+      </div>
+      <div class="form_field">
+        <button type="submit">Enviar</button>
+      </div>
+    </form>
+  </div>

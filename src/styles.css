@@ -1,0 +1,103 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins&display=swap");
+@import "~@angular/material/prebuilt-themes/indigo-pink.css";
+
+:root {
+  --white: white;
+  --background: #0b0e13;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--background);
+}
+
+* {
+  color: var(--white);
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+  word-wrap: break-word;
+  white-space: normal;
+  line-height: normal;
+}
+
+img {
+  width: 100%;
+  height: auto;
+}
+
+.title {
+  font-size: 20px !important;
+  text-align: center;
+}
+
+.big_title {
+  font-size: 30px !important;
+  text-align: center;
+}
+
+hr {
+  width: 70%;
+  border: 0;
+  height: 1px;
+  background-image: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0),
+    rgba(255, 255, 255, 0.75),
+    rgba(255, 253, 253, 0)
+  );
+}
+
+section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 0 40px 0 40px;
+}
+
+button:hover {
+  cursor: pointer;
+}
+
+.c_black {
+  color: black;
+}
+
+.flex_1 {
+  flex: 1;
+}
+
+.flex_2 {
+  flex: 2;
+}
+
+.fade_in {
+  animation: fadeInMoveDown 1s ease forwards;
+}
+
+@keyframes fadeInMoveDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media screen and (min-width: 200px) and (max-width: 640px) {
+  .title {
+    font-size: 20px !important;
+  }
+
+  .big_title {
+    font-size: 20px !important;
+  }
+
+  section {
+    padding: 0 20px 0 20px;
+  }
+}
